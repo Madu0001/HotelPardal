@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Operação (PMS) — Hotel Marsala</title>
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/admin.css" />
+</head>
+<body class="admin" data-guard="admin" data-active="dashboard.html" data-page="dashboard">
+  <div id="page">
+    <div class="page-title"><h1>Operação (PMS)</h1><p>Visão em tempo real do hotel.</p></div>
+
+    <div class="grid grid-4" style="margin-bottom:1.2rem">
+      <div class="stat"><div class="label">Ocupação</div><div class="value" id="s-occ">—</div></div>
+      <div class="stat"><div class="label">Quartos vagos</div><div class="value" id="s-vago">—</div></div>
+      <div class="stat"><div class="label">Em limpeza</div><div class="value" id="s-lim">—</div></div>
+      <div class="stat"><div class="label">Em manutenção</div><div class="value" id="s-man">—</div></div>
+    </div>
+
+    <div class="tabs" data-group="pms">
+      <button class="active" data-tab="t-grid">Grid de ocupação</button>
+      <button data-tab="t-gov">Governança</button>
+      <button data-tab="t-recep">Check-in / Check-out</button>
+    </div>
+
+    <div class="tab-panel active" data-group="pms" id="t-grid">
+      <div class="card">
+        <div class="legend">
+          <span><i style="background:var(--ok)"></i>Vago</span>
+          <span><i style="background:var(--wine-600)"></i>Ocupado</span>
+          <span><i style="background:var(--info)"></i>Limpeza</span>
+          <span><i style="background:var(--warn)"></i>Manutenção</span>
+        </div>
+        <div id="room-grid" class="room-grid"></div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-group="pms" id="t-gov">
+      <div class="card">
+        <h3>Governança (camareiras)</h3>
+        <table>
+          <thead><tr><th>Quarto</th><th>Tarefa</th><th>Responsável</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>204</td><td>Limpeza de saída</td><td>Maria</td><td><span class="badge badge-info">Em andamento</span></td></tr>
+            <tr><td>311</td><td>Arrumação</td><td>Joana</td><td><span class="badge badge-warn">Pendente</span></td></tr>
+            <tr><td>118</td><td>Limpeza de saída</td><td>Maria</td><td><span class="badge badge-ok">Liberado</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-group="pms" id="t-recep">
+      <div class="grid grid-2">
+        <div class="card"><h3>Chegadas de hoje</h3>
+          <table><tbody>
+            <tr><td>Ana Souza</td><td>Luxo · 2 noites</td><td><button class="btn btn-primary btn-sm" onclick="toast('Check-in realizado (simulação)')">Check-in</button></td></tr>
+            <tr><td>Carlos Lima</td><td>Standard · 1 noite</td><td><button class="btn btn-primary btn-sm" onclick="toast('Check-in realizado (simulação)')">Check-in</button></td></tr>
+          </tbody></table></div>
+        <div class="card"><h3>Saídas de hoje</h3>
+          <table><tbody>
+            <tr><td>Paula Reis</td><td>Quarto 207</td><td><button class="btn btn-outline btn-sm" onclick="toast('Check-out realizado (simulação)')">Check-out</button></td></tr>
+          </tbody></table></div>
+      </div>
+    </div>
+  </div>
+  <script src="../assets/js/app.js"></script><script src="../assets/js/pages.js"></script>
+</body>
+</html>

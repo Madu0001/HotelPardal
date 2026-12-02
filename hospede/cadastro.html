@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cadastro — Hotel Marsala</title>
+  <link rel="stylesheet" href="../assets/css/base.css" />
+</head>
+<body data-page="cadastro" style="display:grid;place-items:center;min-height:100vh;padding:1rem">
+  <div class="card" style="width:100%;max-width:440px">
+    <h2>Criar conta</h2>
+    <p class="muted">Leva menos de um minuto. Depois você já pode reservar.</p>
+    <form id="form-cadastro">
+      <div class="field"><label>Nome completo</label><input name="nome" required /></div>
+      <div class="field"><label>E-mail</label><input type="email" name="email" required /></div>
+      <div class="field"><label>Telefone / WhatsApp</label><input type="tel" name="tel" /></div>
+      <div class="field"><label>Senha</label><input type="password" name="senha" minlength="8" required /></div>
+      <button class="btn btn-primary btn-block" type="submit">Criar conta e reservar</button>
+    </form>
+    <p class="small muted" style="margin:1rem 0 0">Já tem conta? <a href="login.html">Entrar</a> · <a href="../index.html">Voltar</a></p>
+  </div>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/pages.js"></script>
+</body>
+</html>

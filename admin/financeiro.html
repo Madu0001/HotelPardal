@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Financeiro e Estoque — Hotel Marsala</title>
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/admin.css" />
+</head>
+<body class="admin" data-guard="admin" data-active="financeiro.html" data-page="financeiro">
+  <div id="page">
+    <div class="page-title"><h1>Financeiro &amp; Estoque</h1><p>Consumo, insumos e indicadores.</p></div>
+
+    <div class="grid grid-4" style="margin-bottom:1.2rem">
+      <div class="stat"><div class="label">Faturamento (mês)</div><div class="value">R$ 184 mil</div></div>
+      <div class="stat"><div class="label">Ocupação média</div><div class="value">72%</div></div>
+      <div class="stat"><div class="label">Diária média (ADR)</div><div class="value">R$ 412</div></div>
+      <div class="stat"><div class="label">RevPAR</div><div class="value">R$ 297</div></div>
+    </div>
+
+    <div class="tabs" data-group="fin">
+      <button class="active" data-tab="f-pos">Lançar consumo (POS)</button>
+      <button data-tab="f-est">Estoque</button>
+    </div>
+
+    <div class="tab-panel active" data-group="fin" id="f-pos">
+      <div class="grid grid-2">
+        <form id="form-pos" class="card">
+          <div class="field"><label>Quarto</label><input name="quarto" required placeholder="Ex.: 204" /></div>
+          <div class="field"><label>Item</label><input name="item" required placeholder="Ex.: Água mineral" /></div>
+          <div class="field"><label>Valor (R$)</label><input type="number" step="0.01" min="0" name="valor" required /></div>
+          <button class="btn btn-primary" type="submit">Lançar no quarto</button>
+        </form>
+        <div class="card"><h3>Últimos lançamentos</h3>
+          <table><thead><tr><th>Quarto</th><th>Item</th><th>Valor</th></tr></thead>
+          <tbody id="tbl-pos"><tr><td>112</td><td>Refrigerante</td><td>R$ 8,00</td></tr></tbody></table></div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-group="fin" id="f-est"><div class="card">
+      <table><thead><tr><th>Item</th><th>Qtd</th><th>Mínimo</th><th>Situação</th></tr></thead>
+      <tbody id="tbl-estoque"></tbody></table>
+    </div></div>
+  </div>
+  <script src="../assets/js/app.js"></script><script src="../assets/js/pages.js"></script>
+</body>
+</html>

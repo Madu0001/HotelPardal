@@ -1,0 +1,47 @@
+/* Painel interno (B2B/PMS): denso, rápido de escanear, mesmo vinho, menos ornamento */
+body.admin { background: #f6f2ee; }
+.a-layout { display: grid; grid-template-columns: 240px 1fr; min-height: 100vh; }
+.a-side { background: var(--wine-900); color: #fff; padding: 1.4rem 1rem; position: sticky; top: 0; height: 100vh; }
+.a-side .brand { padding: 0 .6rem 1.4rem; }
+.a-side nav a {
+  display: block; padding: .7rem .8rem; border-radius: var(--radius-sm); color: rgba(255,255,255,.78);
+  font-size: .92rem; margin-bottom: .2rem;
+}
+.a-side nav a:hover { background: rgba(255,255,255,.08); text-decoration: none; color: #fff; }
+.a-side nav a.active { background: var(--wine-600); color: #fff; }
+.a-main { padding: 0 1.6rem 2rem; min-width: 0; }
+.a-top { display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; margin-bottom: .6rem; }
+.a-top .who { font-size: .88rem; color: var(--muted); }
+
+.stat { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.2rem; }
+.stat .label { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.stat .value { font-family: var(--font-display); font-size: 1.9rem; color: var(--wine-700); }
+
+.room-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: .6rem; }
+.room {
+  border-radius: var(--radius-sm); padding: .6rem .4rem; text-align: center; font-size: .8rem; font-weight: 600;
+  border: 1.5px solid transparent; cursor: pointer; transition: transform .12s;
+}
+.room:hover { transform: scale(1.05); }
+.room small { display: block; font-weight: 400; font-size: .68rem; opacity: .85; }
+.room.vago { background: #e1f2ea; color: var(--ok); }
+.room.ocupado { background: var(--wine-100); color: var(--wine-700); }
+.room.manutencao { background: #fbf0d9; color: var(--warn); }
+.room.limpeza { background: #e1ecf7; color: var(--info); }
+.legend { display: flex; gap: 1rem; flex-wrap: wrap; font-size: .8rem; margin-bottom: 1rem; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: .35rem; }
+
+.tabs { display: flex; gap: .4rem; border-bottom: 1px solid var(--line); margin-bottom: 1.2rem; flex-wrap: wrap; }
+.tabs button { background: none; border: 0; padding: .7rem 1rem; font: 500 .9rem var(--font-body); color: var(--muted); cursor: pointer; border-bottom: 2.5px solid transparent; }
+.tabs button.active { color: var(--wine-700); border-color: var(--wine-600); }
+.tab-panel { display: none; } .tab-panel.active { display: block; }
+
+.bar { height: 8px; background: var(--sand); border-radius: 99px; overflow: hidden; }
+.bar > span { display: block; height: 100%; background: var(--wine-600); }
+.notice { border-left: 4px solid var(--wine-600); background: var(--wine-50); padding: .8rem 1rem; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; margin-bottom: .7rem; }
+
+@media (max-width: 860px) {
+  .a-layout { grid-template-columns: 1fr; }
+  .a-side { position: static; height: auto; }
+  .a-side nav { display: flex; gap: .3rem; flex-wrap: wrap; }
+}

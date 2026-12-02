@@ -1,0 +1,40 @@
+/* ==========================================================
+   Design tokens — edite aqui para mudar a identidade visual
+   ========================================================== */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap");
+
+:root {
+  /* Vermelho escuro / borgonha (cor principal) */
+  --wine-900: #3a0d17;
+  --wine-800: #4b1120;
+  --wine-700: #5e1424;
+  --wine-600: #722f37; /* cor principal */
+  --wine-500: #8a2a3b;
+  --wine-100: #f3e3e5;
+  --wine-50:  #faf1f2;
+
+  /* Neutros quentes */
+  --cream: #faf6f1;
+  --sand:  #efe6dc;
+  --line:  #e6dbd0;
+  --ink:   #2a1a1d;
+  --muted: #7a6a6c;
+  --white: #ffffff;
+
+  /* Acento e estados */
+  --gold:   #b8935a;
+  --ok:     #2f7d5b;
+  --warn:   #c98a1b;
+  --danger: #b3261e;
+  --info:   #3a6ea5;
+
+  /* Tipografia */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Forma e sombra */
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 8px 30px rgba(58, 13, 23, 0.08);
+  --shadow-sm: 0 2px 8px rgba(58, 13, 23, 0.06);
+}

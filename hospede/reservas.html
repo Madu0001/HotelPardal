@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reservas — Hotel Marsala</title>
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/guest.css" />
+</head>
+<body data-guard="guest" data-active="reservas.html" data-page="reservas">
+  <div id="page">
+    <div class="page-title"><h1>Reservas</h1><p>Escolha as datas e veja a disponibilidade na hora.</p></div>
+    <form id="form-busca" class="card">
+      <div class="grid grid-4">
+        <div class="field"><label>Check-in</label><input type="date" id="checkin" required /></div>
+        <div class="field"><label>Check-out</label><input type="date" id="checkout" required /></div>
+        <div class="field"><label>Hóspedes</label><input type="number" min="1" max="6" value="2" /></div>
+        <div class="field"><label>Categoria</label><select id="tipo"></select></div>
+      </div>
+      <button class="btn btn-primary" type="submit">Ver disponibilidade</button>
+    </form>
+    <div id="resultado" class="section"></div>
+  </div>
+  <script src="../assets/js/app.js"></script><script src="../assets/js/pages.js"></script>
+</body>
+</html>

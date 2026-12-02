@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manutenção — Hotel Marsala</title>
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/admin.css" />
+</head>
+<body class="admin" data-guard="admin" data-active="manutencao.html" data-page="manutencao">
+  <div id="page">
+    <div class="page-title"><h1>Manutenção</h1><p>Ordens de serviço e cronograma preventivo.</p></div>
+    <div class="grid grid-2">
+      <form id="form-os" class="card">
+        <h3>Abrir O.S.</h3>
+        <div class="field"><label>Local</label><input name="local" required placeholder="Ex.: Quarto 310" /></div>
+        <div class="field"><label>Problema</label><textarea name="problema" rows="3" required></textarea></div>
+        <button class="btn btn-primary" type="submit">Abrir ordem de serviço</button>
+      </form>
+      <div class="card"><h3>Ordens em andamento</h3>
+        <table><thead><tr><th>Nº</th><th>Local</th><th>Problema</th><th>Status</th></tr></thead>
+        <tbody id="tbl-os">
+          <tr><td>#214</td><td>Quarto 207</td><td>Ar-condicionado sem gelar</td><td><span class="badge badge-info">Em andamento</span></td></tr>
+        </tbody></table></div>
+    </div>
+    <div class="card section" style="margin-top:1.2rem">
+      <h3>Cronograma preventivo</h3>
+      <table><thead><tr><th>Item</th><th>Frequência</th><th>Próxima</th></tr></thead><tbody>
+        <tr><td>Revisão dos elevadores</td><td>Mensal</td><td>20/11</td></tr>
+        <tr><td>Limpeza de ar-condicionado</td><td>Trimestral</td><td>05/12</td></tr>
+        <tr><td>Piscina (análise da água)</td><td>Semanal</td><td>Segunda</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+  <script src="../assets/js/app.js"></script><script src="../assets/js/pages.js"></script>
+</body>
+</html>

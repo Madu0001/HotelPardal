@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Comunicação — Hotel Marsala</title>
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/admin.css" />
+</head>
+<body class="admin" data-guard="admin" data-active="comunicacao.html" data-page="comunicacao">
+  <div id="page">
+    <div class="page-title"><h1>Comunicação interna</h1><p>Escalas, avisos e passagem de turno.</p></div>
+    <div class="tabs" data-group="com">
+      <button class="active" data-tab="c-escala">Escala</button>
+      <button data-tab="c-mural">Mural de avisos</button>
+      <button data-tab="c-livro">Livro de ocorrências</button>
+    </div>
+
+    <div class="tab-panel active" data-group="com" id="c-escala"><div class="card">
+      <table>
+        <thead><tr><th>Colaborador</th><th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th></tr></thead>
+        <tbody>
+          <tr><td>Recepção — Ana</td><td>M</td><td>M</td><td>—</td><td>T</td><td>T</td></tr>
+          <tr><td>Recepção — Bruno</td><td>T</td><td>T</td><td>M</td><td>M</td><td>—</td></tr>
+          <tr><td>Governança — Maria</td><td>M</td><td>M</td><td>M</td><td>—</td><td>M</td></tr>
+        </tbody>
+      </table>
+      <p class="small muted">M = manhã · T = tarde · N = noite</p>
+    </div></div>
+
+    <div class="tab-panel" data-group="com" id="c-mural">
+      <div class="notice"><strong>Diretoria:</strong> Treinamento de segurança obrigatório na sexta, 14h.</div>
+      <div class="notice"><strong>Operação:</strong> Alta ocupação no fim de semana — reforço na governança.</div>
+    </div>
+
+    <div class="tab-panel" data-group="com" id="c-livro"><div class="card">
+      <form onsubmit="event.preventDefault();toast('Ocorrência registrada (simulação).');this.reset()">
+        <div class="field"><label>Turno</label><select><option>Manhã</option><option>Tarde</option><option>Noite</option></select></div>
+        <div class="field"><label>Ocorrência</label><textarea rows="3" required placeholder="Descreva o que o próximo turno precisa saber"></textarea></div>
+        <button class="btn btn-primary" type="submit">Registrar</button>
+      </form>
+    </div></div>
+  </div>
+  <script src="../assets/js/app.js"></script><script src="../assets/js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Avaliações e Pré-check-in — Hotel Marsala</title>
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/guest.css" />
+</head>
+<body data-guard="guest" data-active="avaliacoes.html" data-page="avaliacoes">
+  <div id="page">
+    <div class="page-title"><h1>Avaliações</h1><p>O que nossos hóspedes dizem (exemplos fictícios — integre Booking/TripAdvisor).</p></div>
+    <div class="carousel">
+      <div class="card"><div class="stars">★★★★★</div><p>Atendimento impecável e quarto muito confortável.</p><span class="small muted">— Hóspede A · Booking</span></div>
+      <div class="card"><div class="stars">★★★★★</div><p>Café da manhã excelente e localização perfeita.</p><span class="small muted">— Hóspede B · TripAdvisor</span></div>
+      <div class="card"><div class="stars">★★★★☆</div><p>Ótimo para família, as crianças adoraram a piscina.</p><span class="small muted">— Hóspede C · Booking</span></div>
+    </div>
+
+    <div class="section">
+      <h2>Pré-check-in digital (FNRH)</h2>
+      <p class="muted">Preencha antes de chegar e agilize sua entrada.</p>
+      <form id="form-precheckin" class="card">
+        <div class="grid grid-2">
+          <div class="field"><label>Nome completo</label><input required /></div>
+          <div class="field"><label>CPF ou passaporte</label><input required /></div>
+          <div class="field"><label>Data de nascimento</label><input type="date" required /></div>
+          <div class="field"><label>Nacionalidade</label><input value="Brasileira" /></div>
+          <div class="field"><label>Profissão</label><input /></div>
+          <div class="field"><label>Próxima cidade / procedência</label><input /></div>
+          <div class="field"><label>Motivo da viagem</label>
+            <select><option>Lazer</option><option>Negócios</option><option>Outros</option></select></div>
+          <div class="field"><label>Horário previsto de chegada</label><input type="time" /></div>
+        </div>
+        <button class="btn btn-primary" type="submit">Enviar pré-check-in</button>
+      </form>
+    </div>
+  </div>
+  <script src="../assets/js/app.js"></script><script src="../assets/js/pages.js"></script>
+</body>
+</html>

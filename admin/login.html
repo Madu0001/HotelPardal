@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login Administrativo — Hotel Marsala</title>
+  <link rel="stylesheet" href="../assets/css/base.css" />
+</head>
+<body data-page="loginAdmin" style="display:grid;place-items:center;min-height:100vh;padding:1rem;background:var(--wine-900)">
+  <div class="card" style="width:100%;max-width:380px">
+    <h2>Acesso interno</h2>
+    <p class="muted">Portal exclusivo para colaboradores.</p>
+    <form id="form-login">
+      <div class="field"><label>Usuário</label><input name="usuario" required autocomplete="username" /></div>
+      <div class="field"><label>Senha</label><input type="password" name="senha" required autocomplete="current-password" /></div>
+      <button class="btn btn-primary btn-block" type="submit">Entrar</button>
+    </form>
+    <p class="small muted" style="margin:1rem 0 0"><a href="../index.html">← Voltar ao portal</a></p>
+  </div>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/pages.js"></script>
+</body>
+</html>
