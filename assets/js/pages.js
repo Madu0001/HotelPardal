@@ -6,9 +6,9 @@ window.PAGES = {};
 
 /* ---------- Dados de exemplo (troque por chamadas à API) ---------- */
 const ROOM_TYPES = [
-  { id: "standard", nome: "Standard", preco: 280, cap: 2, desc: "Conforto essencial para estadias práticas.", itens: ["Ar-condicionado", "Wi-Fi", "TV 40\"", "Frigobar"] },
-  { id: "luxo", nome: "Luxo", preco: 450, cap: 3, desc: "Mais espaço, varanda e roupa de cama premium.", itens: ["Ar-condicionado", "Varanda", "Cofre", "Frigobar", "Banheira"] },
-  { id: "familia", nome: "Família", preco: 620, cap: 5, desc: "Ambientes integrados para toda a família.", itens: ["2 ambientes", "Ar-condicionado", "Cofre", "Frigobar", "Cozinha compacta"] },
+  { id: "standard", nome: "Standard", preco: 280, cap: 2, foto: "../assets/img/quartos/standard.jpg", desc: "Conforto essencial para estadias práticas.", itens: ["Ar-condicionado", "Wi-Fi", "TV 40\"", "Frigobar"] },
+  { id: "luxo", nome: "Luxo", preco: 450, cap: 3, foto: "../assets/img/quartos/luxo.jpg", desc: "Mais espaço, varanda e roupa de cama premium.", itens: ["Ar-condicionado", "Varanda", "Cofre", "Frigobar", "Banheira"] },
+  { id: "familia", nome: "Família", preco: 620, cap: 5, foto: "../assets/img/quartos/familia.jpg", desc: "Ambientes integrados para toda a família.", itens: ["2 ambientes", "Ar-condicionado", "Cofre", "Frigobar", "Cozinha compacta"] },
 ];
 
 /* ===================== HÓSPEDE ===================== */
@@ -48,7 +48,7 @@ PAGES.reservas = function () {
 PAGES.acomodacoes = function () {
   document.getElementById("lista-quartos").innerHTML = ROOM_TYPES.map(t => `
     <article class="card room-card">
-      <div class="photo">🛏</div>
+      <div class="photo"><img src="${t.foto}" alt="Quarto ${t.nome}" loading="lazy"></div>
       <h3>${t.nome}</h3>
       <p class="muted">${t.desc}</p>
       <div class="small">Até ${t.cap} hóspedes</div>
